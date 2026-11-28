@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "description": "Air-gapped, schema-validated local quantum error correction tools; decoder output verified against H c = s (mod 2).",
+  "description": "Air-gapped local quantum error correction tools; decoder output verified against H c = s (mod 2).",
   "name": "io.github.GuillaumeLessard/qector-desktop",
   "packages": [
     {
