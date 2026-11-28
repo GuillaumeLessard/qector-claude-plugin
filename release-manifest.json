@@ -73,8 +73,8 @@
   },
   "signing": {
     "algorithm": "ed25519",
-    "public_key": "kYwkMApz4zMgQmJsOya1UZuByvnuikzlxQkQiA8NOJg=",
-    "fingerprint": "6726953ded0a01a4a15cc92d460178f71aa2568c59ee969fc4efe8812c8299dc",
+    "public_key": "alJv4fOgNEmnYQfC2mQ5tX2xNZ9ZUDvzOBQSMHU0KtI=",
+    "fingerprint": "72ca7d27a3fdb6944ed7970920ac4b7dd53a3de7de945c78eb3ae044ee6ab725",
     "signed_files": [
       "INTEGRITY.json (inside every archive)",
       "dist/SHA256SUMS"

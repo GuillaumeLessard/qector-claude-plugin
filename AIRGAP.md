@@ -34,14 +34,14 @@ Carry to the lab: `dist/qector-claude-plugin-2.0.2.zip` (Claude Code) or
 `dist/qector-claude-desktop-2.0.2*.mcpb` (Claude Desktop), the matching
 `wheelhouse-*` directory, `dist/SHA256SUMS` and `dist/SHA256SUMS.sig`.
 Write the signing-key fingerprint from SECURITY.md
-(`6726953ded0a01a4a15cc92d460178f71aa2568c59ee969fc4efe8812c8299dc`) in the lab notebook from an independent source
+(`72ca7d27a3fdb6944ed7970920ac4b7dd53a3de7de945c78eb3ae044ee6ab725`) in the lab notebook from an independent source
 (the published SECURITY.md or the Sigstore log), not from the USB stick.
 
 ## 2. On the air-gapped lab machine
 
 ```bash
 sha256sum -c SHA256SUMS                       # archives
-python3 scripts/sign_release.py --verify . --pubkey kYwkMApz4zMgQmJsOya1UZuByvnuikzlxQkQiA8NOJg=   # origin (run from the extracted source archive)
+python3 scripts/sign_release.py --verify . --pubkey alJv4fOgNEmnYQfC2mQ5tX2xNZ9ZUDvzOBQSMHU0KtI=   # origin (run from the extracted source archive)
 unzip qector-claude-plugin-source-2.0.2.zip -d qector   # the source archive carries the full gate set incl. tests/;
 # the plugin zip (what Claude Code installs) carries everything except tests/ and .github/
 cd qector
@@ -74,7 +74,7 @@ Python cannot intercept. Therefore:
   allowed to launch processes; its `system_setup` needs `offline_wheelhouse`
   anyway);
 - keep `QECTOR_INTEGRITY_STRICT=1` (the default; only `--no-strict-integrity` / `=0` on a development tree lifts it);
-- set `QECTOR_INTEGRITY_PUBKEY=kYwkMApz4zMgQmJsOya1UZuByvnuikzlxQkQiA8NOJg=` so every start also proves the archive's origin, not only its consistency.
+- set `QECTOR_INTEGRITY_PUBKEY=alJv4fOgNEmnYQfC2mQ5tX2xNZ9ZUDvzOBQSMHU0KtI=` so every start also proves the archive's origin, not only its consistency.
 
 ## 4. Verify from the client
 

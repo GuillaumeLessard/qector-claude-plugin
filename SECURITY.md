@@ -133,13 +133,13 @@ transparency log.
 | Field | Value |
 |:------|:------|
 | Algorithm | Ed25519 (`cryptography`, already a runtime dependency) |
-| Public key (base64) | `kYwkMApz4zMgQmJsOya1UZuByvnuikzlxQkQiA8NOJg=` |
-| Fingerprint (SHA-256 of raw key) | `6726953ded0a01a4a15cc92d460178f71aa2568c59ee969fc4efe8812c8299dc` |
+| Public key (base64) | `alJv4fOgNEmnYQfC2mQ5tX2xNZ9ZUDvzOBQSMHU0KtI=` |
+| Fingerprint (SHA-256 of raw key) | `72ca7d27a3fdb6944ed7970920ac4b7dd53a3de7de945c78eb3ae044ee6ab725` |
 
 Pin the key out-of-band and verify before installing:
 
 ```bash
-python scripts/sign_release.py --verify dist --pubkey kYwkMApz4zMgQmJsOya1UZuByvnuikzlxQkQiA8NOJg=
+python scripts/sign_release.py --verify dist --pubkey alJv4fOgNEmnYQfC2mQ5tX2xNZ9ZUDvzOBQSMHU0KtI=
 ```
 
 On the lab host, `QECTOR_INTEGRITY_PUBKEY=<public key>` makes `qector-secure`

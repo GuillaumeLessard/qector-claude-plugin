@@ -11,6 +11,10 @@ decoder change from 2.0.1; the runtime is still `qector-decoder-v3==1.0.1`.
   was not meant for publication. Release 2.0.1 is withdrawn. A clone made
   before that date no longer matches `main`: clone again, or run
   `git fetch origin && git reset --hard origin/main`.
+- **Release-signing key rotated.** The Ed25519 key with fingerprint
+  `6726953d...99dc` is retired; releases from 2.0.2 on are signed with the key
+  `alJv4fOgNEmnYQfC2mQ5tX2xNZ9ZUDvzOBQSMHU0KtI=` (fingerprint `72ca7d27a3fdb6944ed7970920ac4b7dd53a3de7de945c78eb3ae044ee6ab725`), recorded in `release-manifest.json` and
+  `SECURITY.md`.
 - Version strings, documentation and the Desktop bundle name move to 2.0.2.
 
 ## 2.0.1 - 2026-11-05

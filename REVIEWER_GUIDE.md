@@ -9,7 +9,7 @@ outputs are stated; anything else is a defect to report to
 |--:|:--------|:-------|
 | 1 | `python -m venv .v && . .v/bin/activate && pip install -r requirements.lock` (from the extracted source zip) | pip runs in hash-checking mode; 31 distributions |
 | 2 | `sha256sum -c SHA256SUMS` | `OK` for every artifact |
-| 3 | `python scripts/sign_release.py --verify <dir> --pubkey kYwkMApz4zMgQmJsOya1UZuByvnuikzlxQkQiA8NOJg=` | `OK` for `SHA256SUMS.sig` and every archive's `INTEGRITY.json.sig`, fingerprint `6726953ded0a01a4a15cc92d460178f71aa2568c59ee969fc4efe8812c8299dc` (compare with SECURITY.md and the Sigstore log entry) |
+| 3 | `python scripts/sign_release.py --verify <dir> --pubkey alJv4fOgNEmnYQfC2mQ5tX2xNZ9ZUDvzOBQSMHU0KtI=` | `OK` for `SHA256SUMS.sig` and every archive's `INTEGRITY.json.sig`, fingerprint `72ca7d27a3fdb6944ed7970920ac4b7dd53a3de7de945c78eb3ae044ee6ab725` (compare with SECURITY.md and the Sigstore log entry) |
 | 4 | `python scripts/release_validate.py && python scripts/validate_source.py` | `30 passed, 0 failed` from a git checkout, `29 passed` from the source archive (which deliberately omits the registry-only `server.json`); `ALL CLEAR` (29 from the source archive, which deliberately omits the registry-only `server.json`; 30 from a git checkout) |
 | 5 | `python scripts/export_schemas.py --check && python scripts/generate_integrity_manifest.py --check --pubkey <key>` | `schemas/ is in sync (91 files)`; `"passed": true`, `"source": "pinned"` |
 | 6 | `QECTOR_SILENT=1 python -m unittest discover -s tests` | `OK` (158 tests; without the wheel and SDK installed the same command reports `OK (skipped=108)`, never errors) — repeat after `pip install "mcp>=2,<3"` for the second SDK generation |

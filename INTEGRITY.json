@@ -24,7 +24,7 @@
     "mcp/qector_schemas.py": "0f3f8d8398aa7a6310ca9a9f62f17dd1c6411e607166448be6d9f0fa5fbd2194",
     "mcp/qector_signing.py": "bd1c5f88a869a3034dd2f8021f2c5593f2865536140a265f034d7c514f67e724",
     "python/qector_math_ground_truth.py": "4831bda8db958e7c885c93bb111f7eb8ce84d9349b09168bfd11aac258cf5caf",
-    "release-manifest.json": "5b38057c3b6974fb1955b4ed73077ba12463918b907a697c9940d955c3a8cb22",
+    "release-manifest.json": "17fc62d57bfd7561a9b12668fb597cf9ecac09076d861e1650d100aa536924ed",
     "requirements.lock": "b1021d49d3b32988a2917312931a1f994fb4dfd6e57b29b7022e20fc0eac7a59",
     "requirements.txt": "74ea0de4f7fb36f1908e4ae1283213459e570b34a47c1c9b71c5799d76403774",
     "scripts/boot_from_manifest.py": "4795ceda26513cc1c29e81157892ac9bf26540ecb791d14e81a69f3938ebbd76",
