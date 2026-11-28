@@ -1,7 +1,7 @@
 {
   "name": "qector",
   "description": "Air-gapped, schema-validated QECTOR quantum error correction plugin for Claude Code and Claude Desktop: qector-secure MCP server (12 tools), strict math skills and focused agents on qector-decoder-v3.",
-  "version": "2.0.1",
+  "version": "2.0.2",
   "license": "Proprietary",
   "icon": ".claude-plugin/icon.png",
   "author": {

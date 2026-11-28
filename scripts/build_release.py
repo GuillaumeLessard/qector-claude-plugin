@@ -97,6 +97,7 @@ ROOT_DOCS = {
     "README.md",
     "RELEASE_NOTES_v2.0.0.md",
     "RELEASE_NOTES_v2.0.1.md",
+    "RELEASE_NOTES_v2.0.2.md",
     "RELEASE_VALIDATION.md",
     "REVIEWER_GUIDE.md",
     "SECURITY.md",

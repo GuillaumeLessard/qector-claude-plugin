@@ -186,11 +186,11 @@ jobs:
         run: python scripts/validate_plugin_bundle.py
 
       - name: "Boot the Desktop bundle through its manifest command (interpreter configured)"
-        run: python scripts/boot_from_manifest.py dist/qector-claude-desktop-2.0.1.mcpb --python-path "${{ env.pythonLocation }}/python${{ runner.os == 'Windows' && '.exe' || '' }}"
+        run: python scripts/boot_from_manifest.py dist/qector-claude-desktop-2.0.2.mcpb --python-path "${{ env.pythonLocation }}/python${{ runner.os == 'Windows' && '.exe' || '' }}"
         shell: bash
 
       - name: "Boot the Desktop bundle through its manifest command (no setting, launcher searches)"
-        run: python scripts/boot_from_manifest.py dist/qector-claude-desktop-2.0.1.mcpb
+        run: python scripts/boot_from_manifest.py dist/qector-claude-desktop-2.0.2.mcpb
         shell: bash
 
       - name: "Offline wheelhouse install (POSIX installer, shasum on macOS)"
@@ -210,5 +210,5 @@ jobs:
         run: |
           python scripts/build_release.py --desktop --bundle-lib "$RUNNER_TEMP/wh"
           ls dist/
-          for f in dist/qector-claude-desktop-2.0.1-bundled-*.mcpb; do python scripts/boot_from_manifest.py "$f"; done
+          for f in dist/qector-claude-desktop-2.0.2-bundled-*.mcpb; do python scripts/boot_from_manifest.py "$f"; done
         shell: bash

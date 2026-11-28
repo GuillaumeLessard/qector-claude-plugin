@@ -1,4 +1,4 @@
-# QECTOR Claude Plugin User Manual (v2.0.1)
+# QECTOR Claude Plugin User Manual (v2.0.2)
 
 This public plugin provides local Claude skills, agents, commands, and app-free
 MCP servers for the QECTOR quantum-error-correction decoding engine. The
@@ -126,9 +126,9 @@ For the public GitHub source, use
 ### Prebuilt archives
 
 Canonical release archives are generated from `scripts/build_release.py`:
-`dist/qector-claude-plugin-2.0.1.zip` (Claude Code),
-`dist/qector-claude-plugin-source-2.0.1.zip` (source), and
-`dist/qector-claude-desktop-2.0.1.mcpb` (Claude Desktop), each with a
+`dist/qector-claude-plugin-2.0.2.zip` (Claude Code),
+`dist/qector-claude-plugin-source-2.0.2.zip` (source), and
+`dist/qector-claude-desktop-2.0.2.mcpb` (Claude Desktop), each with a
 `.sha256` sidecar. An optional single-skill ZIP for the claude.ai custom-skill
 uploader is still produced by `scripts/pro_pack.py --skill qector-core`.
 

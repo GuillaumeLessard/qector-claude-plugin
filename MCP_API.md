@@ -25,7 +25,7 @@ both as `structuredContent` and as canonical JSON text in `content[0]`:
   "tool": "decode_syndrome",
   "status": "verified | reference_only | measured | not_checked | error",
   "claim_class": "runtime_verified | verification_failed | reference_only | machine_scoped_measurement | metadata_or_unverified | none",
-  "provenance": {"server": "qector-secure-mcp", "server_version": "2.0.1", "reference_manual": "10.5281/zenodo.21941046", "mcp_sdk": "1.30.0", "contract_sha256": "..."},
+  "provenance": {"server": "qector-secure-mcp", "server_version": "2.0.2", "reference_manual": "10.5281/zenodo.21941046", "mcp_sdk": "1.30.0", "contract_sha256": "..."},
   "runtime": {"qector_decoder_v3": "1.0.0", "elapsed_ms": 0.9},
   "scope": {"tool": "decode_syndrome", "stability": "stable", "network": "local_only", "performance_claim": "none"},
   "verification": {"status": "verified", "checks": ["runtime_contract", "theorem_1_syndrome_faithfulness"]},

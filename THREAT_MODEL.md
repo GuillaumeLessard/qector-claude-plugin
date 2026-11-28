@@ -1,4 +1,4 @@
-# Threat model — QECTOR Claude Plugin 2.0.1
+# Threat model — QECTOR Claude Plugin 2.0.2
 
 ## Assets
 

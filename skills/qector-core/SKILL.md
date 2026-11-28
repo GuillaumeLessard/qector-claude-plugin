@@ -2,7 +2,7 @@
 name: qector-core
 description: >-
   Core domain knowledge and verified facts for the QECTOR quantum
-  error correction platform (plugin v2.0.1, decoder wheel 1.0.1).
+  error correction platform (plugin v2.0.2, decoder wheel 1.0.1).
   Covers the default qector-secure MCP server (12 tools: 8 stable + 4
   control-plane, air-gapped, schema-validated), the library server, the
   opt-in research server (29 provisional tools including the
@@ -14,7 +14,7 @@ description: >-
   and local-by-default operation with an opt-in PyPI freshness check.
 ---
 
-# QECTOR Core - Verified Platform Facts (plugin v2.0.1)
+# QECTOR Core - Verified Platform Facts (plugin v2.0.2)
 
 Ground every answer in the verified facts below. If a request references a tool,
 decoder, command, or API that is not listed here or in

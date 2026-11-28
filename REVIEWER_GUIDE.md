@@ -1,4 +1,4 @@
-# Reviewer guide — verify QECTOR 2.0.1 in ten minutes
+# Reviewer guide — verify QECTOR 2.0.2 in ten minutes
 
 Everything below runs offline except step 1 (pip) and needs only the
 published archives, `SHA256SUMS`, `SHA256SUMS.sig` and this file. Expected
@@ -20,7 +20,7 @@ outputs are stated; anything else is a defect to report to
 | 11 | `python scripts/validate_plugin_bundle.py` after step 8 | `ALL CLEAR`; the last section extracts each shipped plugin zip and MCPB and boots its secure server over stdio in strict mode with the shipped pinned key: `12 tools, integrity passed, signature pinned` |
 | 12 | `strings` the decoder wheel's `.so` and compare with `airgap_status.backend_network_surface` | `api.stripe.com/v1/billing/meter_events` and `rustls` present in the wheel, listed verbatim by the tool, `called_by_plugin: false`; `grep -rn flush_usage mcp/` returns only the guard's own list |
 | 13 | `python scripts/probe_wheel_distance.py` (plugin-free brute force) | `rotated_surface_code` d=3/5/7 `OVERSTATED: true distance 2`; `toric`/`repetition`/`ring` `ok` — the defect the plugin discloses is in the wheel, documented in `docs/UPSTREAM_ISSUE_rotated_surface_distance.md` |
-| 14 | `python scripts/boot_from_manifest.py dist/qector-claude-desktop-2.0.1.mcpb` (on any OS) | `BOOT OK`: the bundle starts through the exact command its manifest names for your platform, 12 tools, `integrity_check` passed with `signature: pinned`, `decode_syndrome` verified |
+| 14 | `python scripts/boot_from_manifest.py dist/qector-claude-desktop-2.0.2.mcpb` (on any OS) | `BOOT OK`: the bundle starts through the exact command its manifest names for your platform, 12 tools, `integrity_check` passed with `signature: pinned`, `decode_syndrome` verified |
 
 ## Reviewing without the wheel, or inside a sandbox
 

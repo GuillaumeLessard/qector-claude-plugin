@@ -14,7 +14,7 @@ This is the check that only a native Windows / macOS / Linux run can give:
 that the launcher the manifest names (``sh`` + POSIX script, or
 ``powershell.exe -File`` + ``.ps1``) really starts the server on that OS.
 
-    python scripts/boot_from_manifest.py dist/qector-claude-desktop-2.0.1.mcpb
+    python scripts/boot_from_manifest.py dist/qector-claude-desktop-2.0.2.mcpb
     python scripts/boot_from_manifest.py <bundle> --python-path "C:\\Python312\\python.exe"
 """
 

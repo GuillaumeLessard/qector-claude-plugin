@@ -94,7 +94,7 @@ from qector_schemas import SCHEMA_DIALECT  # noqa: E402
 library: Any = None
 
 SERVER_NAME = "qector-secure-mcp"
-SERVER_VERSION = "2.0.1"
+SERVER_VERSION = "2.0.2"
 REF_DOI = "10.5281/zenodo.21941046"
 PROFILES = ("safe", "research")
 RESEARCH_COMPAT_ALIAS = "research_compat_report"

@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.0.2 - 2026-11-27
+
+Repository maintenance release. No tool, schema, profile, dependency or
+decoder change from 2.0.1; the runtime is still `qector-decoder-v3==1.0.1`.
+
+### Changed
+
+- **History of `main` rewritten on 2026-11-27** to remove one document that
+  was not meant for publication. Release 2.0.1 is withdrawn. A clone made
+  before that date no longer matches `main`: clone again, or run
+  `git fetch origin && git reset --hard origin/main`.
+- Version strings, documentation and the Desktop bundle name move to 2.0.2.
+
 ## 2.0.1 - 2026-11-05
 
 Re-pin to `qector-decoder-v3==1.0.1`, which fixes upstream the wheel defects

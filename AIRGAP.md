@@ -1,6 +1,6 @@
 # Air-gapped and laboratory deployment
 
-This guide takes a QECTOR 2.0.1 install from a connected build host to a
+This guide takes a QECTOR 2.0.2 install from a connected build host to a
 machine with no network, verifies it, and explains exactly what the
 in-process guards do and do not guarantee.
 
@@ -30,8 +30,8 @@ python scripts/build_release.py --all
 python scripts/build_release.py --desktop --bundle-lib wheelhouse-linux
 ```
 
-Carry to the lab: `dist/qector-claude-plugin-2.0.1.zip` (Claude Code) or
-`dist/qector-claude-desktop-2.0.1*.mcpb` (Claude Desktop), the matching
+Carry to the lab: `dist/qector-claude-plugin-2.0.2.zip` (Claude Code) or
+`dist/qector-claude-desktop-2.0.2*.mcpb` (Claude Desktop), the matching
 `wheelhouse-*` directory, `dist/SHA256SUMS` and `dist/SHA256SUMS.sig`.
 Write the signing-key fingerprint from SECURITY.md
 (`6726953ded0a01a4a15cc92d460178f71aa2568c59ee969fc4efe8812c8299dc`) in the lab notebook from an independent source
@@ -42,7 +42,7 @@ Write the signing-key fingerprint from SECURITY.md
 ```bash
 sha256sum -c SHA256SUMS                       # archives
 python3 scripts/sign_release.py --verify . --pubkey kYwkMApz4zMgQmJsOya1UZuByvnuikzlxQkQiA8NOJg=   # origin (run from the extracted source archive)
-unzip qector-claude-plugin-source-2.0.1.zip -d qector   # the source archive carries the full gate set incl. tests/;
+unzip qector-claude-plugin-source-2.0.2.zip -d qector   # the source archive carries the full gate set incl. tests/;
 # the plugin zip (what Claude Code installs) carries everything except tests/ and .github/
 cd qector
 sh scripts/install_offline.sh /media/usb/wheelhouse-linux ./.venv-qector
@@ -104,7 +104,7 @@ Set `QECTOR_AUDIT_DIR` (or the Desktop `audit_dir` user setting). Each
 tool call appends one JSON line to `<dir>/qector-secure-mcp.audit.jsonl`:
 
 ```json
-{"sequence":1,"timestamp_ns":...,"server":"qector-secure-mcp","server_version":"2.0.1",
+{"sequence":1,"timestamp_ns":...,"server":"qector-secure-mcp","server_version":"2.0.2",
  "tool":"decode_syndrome","arguments_sha256":"...","status":"verified","error_code":null,
  "envelope_sha256":"...","elapsed_ms":0.9,"previous_sha256":"000...0","record_sha256":"..."}
 ```

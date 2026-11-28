@@ -1,4 +1,4 @@
-# QECTOR Claude Plugin 2.0.1 - production runtime.
+# QECTOR Claude Plugin 2.0.2 - production runtime.
 # Supported interpreters: CPython 3.10-3.13 (mcp requires >=3.10; the
 # plugin is tested on 3.10-3.13, qector-decoder-v3 1.0.1 ships 3.9-3.14). Exact, tested versions of
 # the whole transitive closure live in requirements.lock, which is what the

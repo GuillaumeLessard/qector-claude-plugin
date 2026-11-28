@@ -6,7 +6,7 @@
 |:------|:------|
 | Plugin name | `qector` |
 | Display name | QECTOR Quantum Error Correction |
-| Version | 2.0.1 |
+| Version | 2.0.2 |
 | Contract | `QECTORToolResult` 2.0 (`mcp/qector_mcp_contract.py`, `schemas/`) |
 | License | Proprietary — see [LICENSE.md](LICENSE.md) |
 | Author | Guillaume Lessard <admin@qector.store> |

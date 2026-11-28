@@ -1,4 +1,4 @@
-# QECTOR MCP Cheat Sheet (plugin v2.0.1)
+# QECTOR MCP Cheat Sheet (plugin v2.0.2)
 
 ## 0. Default Server (`qector-secure` — 12 tools, air-gapped)
 

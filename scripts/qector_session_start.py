@@ -19,7 +19,7 @@ def main():
         except importlib.metadata.PackageNotFoundError:
             library_version = "not installed"
         print(
-            "QECTOR plugin 2.0.1 active: 28 skills (start with qector-core and "
+            "QECTOR plugin 2.0.2 active: 28 skills (start with qector-core and "
             "qector-math-foundations); agents=qec-researcher,qec-developer,"
             "qec-validator,qec-hardware-engineer,qec-sysadmin"
         )

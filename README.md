@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/GuillaumeLessard/.github/main/profile/logo_banner.png" alt="QECTOR" width="70%" />
 </p>
 
-# QECTOR Claude Plugin 2.0.1
+# QECTOR Claude Plugin 2.0.2
 
 **Air-gapped, schema-validated, audited quantum error correction for
 Claude Code and Claude Desktop, built on `qector-decoder-v3==1.0.1`.**
@@ -72,7 +72,7 @@ The server itself is unaffected.
 
 **Claude Desktop**
 
-Install `qector-claude-desktop-2.0.1.mcpb` (Settings → Extensions →
+Install `qector-claude-desktop-2.0.2.mcpb` (Settings → Extensions →
 Advanced → Install Extension). The bundle runs the same secure server in
 strict-integrity mode; the optional *Audit log directory* setting enables
 the hash-chained log. A platform-specific bundle with the runtime vendored
@@ -152,7 +152,7 @@ gates, the wheel's native network surface), [THREAT_MODEL.md](THREAT_MODEL.md)
 | MCP API contract 2.0 | [MCP_API.md](MCP_API.md) |
 | Air-gapped deployment | [AIRGAP.md](AIRGAP.md) |
 | Threat model | [THREAT_MODEL.md](THREAT_MODEL.md) |
-| Release notes | [RELEASE_NOTES_v2.0.1.md](RELEASE_NOTES_v2.0.1.md) · [RELEASE_NOTES_v2.0.0.md](RELEASE_NOTES_v2.0.0.md) · [CHANGELOG.md](CHANGELOG.md) |
+| Release notes | [RELEASE_NOTES_v2.0.2.md](RELEASE_NOTES_v2.0.2.md) · [RELEASE_NOTES_v2.0.1.md](RELEASE_NOTES_v2.0.1.md) · [RELEASE_NOTES_v2.0.0.md](RELEASE_NOTES_v2.0.0.md) · [CHANGELOG.md](CHANGELOG.md) |
 | Upstream wheel defect report (rotated surface distance) | [docs/UPSTREAM_ISSUE_rotated_surface_distance.md](docs/UPSTREAM_ISSUE_rotated_surface_distance.md) · `scripts/probe_wheel_distance.py` |
 | User manual | [docs/User_Manual.md](docs/User_Manual.md) |
 | Desktop setup | [CLAUDE_DESKTOP.md](CLAUDE_DESKTOP.md) |

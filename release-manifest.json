@@ -2,7 +2,7 @@
   "schema_version": 1,
   "release": {
     "name": "qector-claude-plugin",
-    "version": "2.0.1",
+    "version": "2.0.2",
     "license": "Proprietary",
     "repository": "https://github.com/GuillaumeLessard/qector-claude-plugin"
   },
@@ -30,7 +30,7 @@
       "default_servers": [
         "qector-desktop-mcp"
       ],
-      "artifact": "qector-claude-desktop-2.0.1.mcpb",
+      "artifact": "qector-claude-desktop-2.0.2.mcpb",
       "entry_point": "mcp/mcp_server_secure.py --profile safe"
     },
     "claude_web_mobile": {

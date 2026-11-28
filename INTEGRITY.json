@@ -1,9 +1,9 @@
 {
   "algorithm": "sha256",
   "files": {
-    ".claude-desktop-extension/manifest.json": "e25ec707d69bd7752ceea1b21228b461a9a1612aafae59efae47a8f1bbfc2c5c",
-    ".claude-plugin/marketplace.json": "254d90e81d2fa96820331409bbadc6a2f0ae3a3efdfcab403cad96cb06a3227d",
-    ".claude-plugin/plugin.json": "667b9c6e25ec2e55d36fb0d6262aa944a195f62f112718ecd75863821ae2bc73",
+    ".claude-desktop-extension/manifest.json": "6f047957c59f73972097f2922b781a49b6eb118addd8b4df156cb5db1f9fcc67",
+    ".claude-plugin/marketplace.json": "ad8f76e45a9b4df10afc470a2b046029a082c51b8942e5a7689845595a68b717",
+    ".claude-plugin/plugin.json": "58ab525f2c833804f4d508ff09c9a57bd850a8f21dfa47d7760385bcf340fb82",
     ".mcp.json": "98d3138b63faa6a2a3f950fcb4fa9379ccb32af0b46f8446d0d81a6b50b33fa2",
     "hooks/hooks.json": "9c8ce98e71c144f05c4f4bba9fc21b94904da3aa7cfbdd2660f4b97cdd877f6e",
     "mcp/_smoke_bench.py": "3649bc699a2621071d55340f63f715b9aba663be7971dfde52a62eec29a3d270",
@@ -12,9 +12,9 @@
     "mcp/_validate_all.py": "ac795cd46da474f02113aabdd6f281ceb1a37591e8f0d1017815f1054b269615",
     "mcp/mcp_server_admin.py": "806ce47f2ef5613fe56f7a8463ab20743f9420011d35b0189a5d2a1737e86802",
     "mcp/mcp_server_desktop.py": "1a2e4909f1b54f7112c2010b61ea69ff7fa725cadeee736685a9497322f7ea0e",
-    "mcp/mcp_server_library.py": "83ca54460e4ca0e1bf1e0e19ab38e2bb25146b59833c849dab93d710ca58ef5d",
-    "mcp/mcp_server_qector_bench.py": "4365183b9eceeb8293b24e1054b668884f9df51559afdf7134e6c439d3e0f62b",
-    "mcp/mcp_server_secure.py": "2cc7e881cf62f26e92867c23c9d85a1d3c1b080af501f93657ae39c3edc4fa5e",
+    "mcp/mcp_server_library.py": "eca699e65f4b60634f4b7a8d2d2cb3afc18a6c2f56eb46d6c87bc0171876e20a",
+    "mcp/mcp_server_qector_bench.py": "ca5d74a72f5d1560cc3800cf255dfc1dac5d310e9fc5ea65456198f7cdb1aaea",
+    "mcp/mcp_server_secure.py": "60c80686041fec1a5db4cd6a722cd5401c758edea540e12120078368a1f02251",
     "mcp/qector_airgap.py": "b42b168961824cb8ee26eab7347a77a40ea68d13f7c4555e31af6548e9dffd0f",
     "mcp/qector_audit.py": "42578c15a75f43da2efbee8382c2d75e5ceeeaac99fe088b7ca95434f80750e2",
     "mcp/qector_codes.py": "cd6c3b7649387af05b516a39c1f17392c158b7cae9b8ead206da6516b8f966b8",
@@ -24,11 +24,11 @@
     "mcp/qector_schemas.py": "0f3f8d8398aa7a6310ca9a9f62f17dd1c6411e607166448be6d9f0fa5fbd2194",
     "mcp/qector_signing.py": "bd1c5f88a869a3034dd2f8021f2c5593f2865536140a265f034d7c514f67e724",
     "python/qector_math_ground_truth.py": "4831bda8db958e7c885c93bb111f7eb8ce84d9349b09168bfd11aac258cf5caf",
-    "release-manifest.json": "b99526d3aa220f7904dbfc549f71995f326e7356e8c8869a5880a4bd1bcf2487",
+    "release-manifest.json": "5b38057c3b6974fb1955b4ed73077ba12463918b907a697c9940d955c3a8cb22",
     "requirements.lock": "b1021d49d3b32988a2917312931a1f994fb4dfd6e57b29b7022e20fc0eac7a59",
-    "requirements.txt": "cafc5c1c6b1532f9dd066de62e0bf3e300b1df430014be09cbcbd9f5d5e8a5f6",
-    "scripts/boot_from_manifest.py": "4f54ecd955ee57bc2160ab340099410af087bf5f9624cad00dd6104a0fa88a6e",
-    "scripts/build_release.py": "9992c3fc29a8014002c4b0195e790250e6b6c61443855337f2818c653f09bb19",
+    "requirements.txt": "74ea0de4f7fb36f1908e4ae1283213459e570b34a47c1c9b71c5799d76403774",
+    "scripts/boot_from_manifest.py": "4795ceda26513cc1c29e81157892ac9bf26540ecb791d14e81a69f3938ebbd76",
+    "scripts/build_release.py": "ad27a5379c19412e983252510d6d1b1475747ac5a3ff7521950b92929b004276",
     "scripts/build_wheelhouse.py": "32055e860139fe9f5ff6e6669de13c341a4e2105a28b158060d2d4031c3ea439",
     "scripts/configure_claude_desktop.py": "70f42a79b891114791bfd62708f25800fc5adaaf673944e8a4b5e49dddea23f9",
     "scripts/export_schemas.py": "2b53c7759c1a87321fa35f9698d7a4d2297c21a2ddb19ff47a030f6cc4e0a428",
@@ -44,7 +44,7 @@
     "scripts/qector-python.cmd": "bdd6222abd42ab7b6d016410a96c6d95a3b36a6629e4535633bb5beb3f19d1fe",
     "scripts/qector-python.ps1": "47ec2af407eb88bad6e244e0f60201cc4617e336542a1b71669ee708bb2432ed",
     "scripts/qector_runtime_check.py": "49244f2f865e613c47df7cfa346a24bfae19da63024864505d7bd83e32f7548a",
-    "scripts/qector_session_start.py": "a5aedea8ab9c0275d7368815242e9e208a682e45f18a9113dd84b90cb08d3526",
+    "scripts/qector_session_start.py": "d463c977d013646e48194d9885ae049d07d8dd20a6f50ee981938afa841a8621",
     "scripts/qector_system_setup.py": "cfcd256f9b367dd7c65c0117d2c8d9fe57c795db8079d2786d17d11ba2659980",
     "scripts/qector_tool_log.py": "9617d8c20fd3b38a4a46fc3ccaf67a214b729b577e741cb11e85874aefab5e0f",
     "scripts/rebuild_and_validate.bat": "dc5dd7cd1730756059107dce6525951fcb38ac44519cc981113d294aac7bb645",
@@ -60,5 +60,5 @@
     "scripts/validate_source.py": "65bb734e4f3d2d161b2937d128f0d1a10a233fa8f1050a6a1f7e4e3805e413c2"
   },
   "manifest_version": "1",
-  "release_version": "2.0.1"
+  "release_version": "2.0.2"
 }
