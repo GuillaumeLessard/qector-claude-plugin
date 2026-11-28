@@ -10,8 +10,8 @@ Key handling
 ------------
 The private key never enters the repository or an archive. The public key
 (32 raw bytes, base64) and its SHA-256 fingerprint are recorded in
-``release-manifest.json`` under ``signing`` and published in SECURITY.md
-and in the collaboration proposal, so a reviewer can pin the key
+``release-manifest.json`` under ``signing`` and published in SECURITY.md,
+so a reviewer can pin the key
 out-of-band and verify that the archive they hold was produced by the
 key holder. ``cryptography`` (already a hard dependency of the decoder
 wheel) provides the primitive; no new dependency is introduced.

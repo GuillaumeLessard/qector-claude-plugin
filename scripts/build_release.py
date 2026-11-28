@@ -83,7 +83,6 @@ SOURCE_EXCLUDE_PREFIXES: tuple[str, ...] = ()
 ROOT_DOCS = {
     "AGENTS.md",
     "AIRGAP.md",
-    "ANTHROPIC_COLLABORATION_PROPOSAL.md",
     "ARCHITECTURE.md",
     "CHANGELOG.md",
     "CLAUDE.md",

@@ -125,8 +125,8 @@ placeholders. Breaking changes are marked **[breaking]**.
 - Family health probe (`ok` / `unscored` / `weak` / `degenerate`) in
   `list_code_families` and `code_family_info`; degenerate constructions
   are refused, weak ones decode with a warning carried in the envelope.
-- `THREAT_MODEL.md`, `AIRGAP.md`, `ANTHROPIC_COLLABORATION_PROPOSAL.md`,
-  rewritten `SECURITY.md`, `MCP_API.md`, `README.md`.
+- `THREAT_MODEL.md`, `AIRGAP.md`, rewritten `SECURITY.md`, `MCP_API.md`,
+  `README.md`.
 - 57 new tests (`tests/test_secure_server.py`, `tests/test_airgap.py`,
   `tests/test_contract_v2.py`, secure-server stdio conformance).
 

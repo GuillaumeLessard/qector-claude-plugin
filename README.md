@@ -152,7 +152,6 @@ gates, the wheel's native network surface), [THREAT_MODEL.md](THREAT_MODEL.md)
 | MCP API contract 2.0 | [MCP_API.md](MCP_API.md) |
 | Air-gapped deployment | [AIRGAP.md](AIRGAP.md) |
 | Threat model | [THREAT_MODEL.md](THREAT_MODEL.md) |
-| Anthropic collaboration proposal | [ANTHROPIC_COLLABORATION_PROPOSAL.md](ANTHROPIC_COLLABORATION_PROPOSAL.md) |
 | Release notes | [RELEASE_NOTES_v2.0.1.md](RELEASE_NOTES_v2.0.1.md) · [RELEASE_NOTES_v2.0.0.md](RELEASE_NOTES_v2.0.0.md) · [CHANGELOG.md](CHANGELOG.md) |
 | Upstream wheel defect report (rotated surface distance) | [docs/UPSTREAM_ISSUE_rotated_surface_distance.md](docs/UPSTREAM_ISSUE_rotated_surface_distance.md) · `scripts/probe_wheel_distance.py` |
 | User manual | [docs/User_Manual.md](docs/User_Manual.md) |
