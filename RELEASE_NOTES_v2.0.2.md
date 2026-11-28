@@ -16,7 +16,7 @@ the 12 default tools, the schemas and the pinned backend
 ## Install and verify
 
 - Claude Code: `qector-claude-plugin-2.0.2.zip`; Claude Desktop:
-  `qector-claude-desktop-2.0.2.mcpb` (or the bundled Linux x86-64 build).
+  `qector-claude-desktop-2.0.2.mcpb`.
 - Verify the release: `sha256sum -c SHA256SUMS`, then
   `python scripts/sign_release.py --verify . --pubkey kYwkMApz4zMgQmJsOya1UZuByvnuikzlxQkQiA8NOJg=`
   (full key and fingerprint `6726953d...99dc` in `release-manifest.json`).
